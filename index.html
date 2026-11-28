@@ -1902,6 +1902,32 @@ paginaEventos();
 });
 
 // FIM DO SISTEMA DE EVENTOS
+  const perfilOriginal = profile;
+
+profile = function(){
+
+perfilOriginal();
+
+const admin = el('section');
+
+admin.className = 'entry';
+
+el('h2','🔐 Administração',admin);
+
+el('p','Acesso exclusivo do administrador.',admin);
+
+const botao = btn(
+'Acessar painel administrativo',
+()=>{
+window.location.href='admin.html';
+},
+admin
+);
+
+botao.style.cssText =
+'width:100%;background:#194c36;color:white;padding:16px';
+
+};
 </script>
 
 </body>
